@@ -1,1 +1,2 @@
-const n=5;
+const n=6;
+var b = 5;
